@@ -59,11 +59,11 @@
         "@capacitor/splash-screen": "^8.0.1",
         "@capacitor/status-bar": "^8.0.4",
         "date-fns": "^4.4.0",
-        "i18next": "^26.7.2",
+        "i18next": "^27.2.11",
         "lucide-react": "1.16.0",
         "react": "19.3.1",
         "react-dom": "19.3.1",
-        "react-i18next": "^17.0.11",
+        "react-i18next": "^18.0.3",
         "react-router-dom": "^7.18.5"
     },
     "devDependencies": {
