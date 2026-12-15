@@ -12,6 +12,7 @@ function EventItem({ event, onEdit }) {
   const { t, i18n } = useTranslation();
   const { today } = useStore();
   const label = eventLabel(event, t);
+  const host = event.link ? new URL(event.link).hostname : '';
   return (
     <li className="overflow-hidden rounded-2xl bg-base-100 shadow-sm">
       <button
@@ -32,11 +33,11 @@ function EventItem({ event, onEdit }) {
           <button
             type="button"
             className="btn btn-ghost btn-sm min-h-11 w-full justify-start gap-2 normal-case"
-            aria-label={t('fd.events.openLink', { label })}
+            aria-label={t('fd.events.openLink', { label, host })}
             onClick={() => openLink(event.link)}
           >
             <ExternalLink aria-hidden="true" className="h-4 w-4 shrink-0" />
-            <span className="min-w-0 truncate">{new URL(event.link).hostname}</span>
+            <span className="min-w-0 truncate">{host}</span>
           </button>
         </div>
       )}

@@ -1,16 +1,13 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import { useCallback, useMemo, useState } from 'react';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import { StoreContext } from '../data/useStore.js';
 import { defaultStore } from '../domain/store.js';
 import { createPlan, setStepDone } from '../domain/plans.js';
 import * as agenda from '../domain/agenda.js';
 import { setAgenda } from '../domain/agenda.js';
 import { openLink } from '../native/openLink.js';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import FamilyWeeks from './FamilyWeeks.jsx';
 
 vi.mock('../native/openLink.js', () => ({ openLink: vi.fn() }));
@@ -24,7 +21,6 @@ const NEXT = '2026-10-12';
 const AFTER = '2026-10-19';
 let current;
 
-// eslint-disable-next-line no-unused-vars -- used via JSX
 function Harness({ initial }) {
   const [store, setStore] = useState(initial);
   current = store;

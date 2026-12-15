@@ -1,9 +1,7 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, expect, it, vi } from 'vitest';
-// eslint-disable-next-line no-unused-vars -- used in JSX
 import ErrorBoundary from './ErrorBoundary.jsx';
 vi.mock('../utils/native.js', () => ({ isNative: false }));
-// eslint-disable-next-line no-unused-vars -- used in JSX
 function Broken() {
   throw new Error('test screen failure');
 }

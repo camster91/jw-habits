@@ -1,6 +1,5 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { act, fireEvent, render, screen } from '@testing-library/react';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import HoldToCheck from './HoldToCheck.jsx';
 import { haptics } from '../utils/native.js';
 

@@ -1,12 +1,10 @@
 import { useState } from 'react';
 import { fireEvent, render, screen } from '@testing-library/react';
 import { expect, it } from 'vitest';
-// eslint-disable-next-line no-unused-vars -- used in JSX
 import StepReading from './StepReading.jsx';
 import { defaultStore } from '../../domain/store.js';
 import { nextChapters } from '../../domain/bible.js';
 let current;
-// eslint-disable-next-line no-unused-vars -- used in JSX
 function Harness() {
   const [store, change] = useState({
     ...defaultStore('2026-09-01', 'en'),

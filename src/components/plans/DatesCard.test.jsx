@@ -1,13 +1,11 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import { useCallback, useMemo, useState } from 'react';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import { StoreContext } from '../../data/useStore.js';
 import { defaultStore, MAX_EVENTS, validateStore } from '../../domain/store.js';
 import { addEvent } from '../../domain/events.js';
 import { addDays } from '../../domain/day.js';
 import { openLink } from '../../native/openLink.js';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import DatesCard from './DatesCard.jsx';
 
 vi.mock('../../native/openLink.js', () => ({ openLink: vi.fn() }));
@@ -15,7 +13,6 @@ vi.mock('../../native/openLink.js', () => ({ openLink: vi.fn() }));
 const TODAY = '2026-11-01';
 let current;
 
-// eslint-disable-next-line no-unused-vars -- used via JSX
 function Harness({ initial }) {
   const [store, setStore] = useState(initial);
   current = store;
@@ -120,7 +117,9 @@ describe('DatesCard', () => {
     });
     renderCard(s);
     fireEvent.click(
-      within(card()).getByRole('button', { name: 'Open link for Circuit overseer visit' })
+      within(card()).getByRole('button', {
+        name: 'Open link for Circuit overseer visit: example.org',
+      })
     );
     expect(openLink).toHaveBeenCalledWith('https://example.org/visit');
   });

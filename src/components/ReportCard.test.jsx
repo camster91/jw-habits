@@ -1,12 +1,10 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { useMemo } from 'react';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import { StoreContext } from '../data/useStore.js';
 import { defaultStore } from '../domain/store.js';
 import { ROUTINE_IDS } from '../domain/routines.js';
 import { setMinistry } from '../domain/today.js';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import ReportCard from './ReportCard.jsx';
 
 function makeStore({ ministry = true, pioneer = false } = {}) {
@@ -22,7 +20,6 @@ function makeStore({ ministry = true, pioneer = false } = {}) {
   return logged;
 }
 
-// eslint-disable-next-line no-unused-vars -- used via JSX
 function Harness({ store, today }) {
   const value = useMemo(() => ({ store, update: () => {}, today }), [store, today]);
   return (

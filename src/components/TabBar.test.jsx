@@ -1,8 +1,6 @@
 import { describe, it, expect, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import { MemoryRouter } from 'react-router-dom';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import TabBar from './TabBar.jsx';
 
 const renderBar = (path, onOpenSettings = () => {}) =>

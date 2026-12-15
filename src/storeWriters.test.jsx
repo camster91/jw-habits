@@ -8,7 +8,6 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import { useCallback, useMemo, useState } from 'react';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import { StoreContext } from './data/useStore.js';
 import { addDays } from './domain/day.js';
 import { portionSize } from './domain/bible.js';
@@ -25,11 +24,8 @@ import {
 import { setChaptersRead, setMinistry } from './domain/today.js';
 import { applyFeed } from './domain/whatsNew.js';
 import { migrateV1 } from './domain/migrateV1.js';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import Onboarding from './screens/onboarding/Onboarding.jsx';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import SettingsSheet from './screens/SettingsSheet.jsx';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import Today from './screens/Today.jsx';
 
 vi.mock('./utils/native.js', () => ({ isNative: false, haptics: { success: vi.fn() } }));
@@ -53,7 +49,6 @@ function failures() {
   return results.filter((r) => !r.ok);
 }
 
-// eslint-disable-next-line no-unused-vars -- used via JSX
 function Harness({ initial, children }) {
   const [store, setStore] = useState(initial);
   const update = useCallback(
