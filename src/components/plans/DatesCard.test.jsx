@@ -120,7 +120,9 @@ describe('DatesCard', () => {
     });
     renderCard(s);
     fireEvent.click(
-      within(card()).getByRole('button', { name: 'Open link for Circuit overseer visit' })
+      within(card()).getByRole('button', {
+        name: 'Open link for Circuit overseer visit: example.org',
+      })
     );
     expect(openLink).toHaveBeenCalledWith('https://example.org/visit');
   });
