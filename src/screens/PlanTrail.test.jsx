@@ -1,10 +1,8 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import { useCallback, useMemo, useState } from 'react';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { openLink } from '../native/openLink.js';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import { StoreContext } from '../data/useStore.js';
 import { defaultStore } from '../domain/store.js';
 import { finderUrl } from '../domain/bible.js';
@@ -18,7 +16,6 @@ import {
   updateStep,
 } from '../domain/plans.js';
 import { PLAN_COLOURS } from '../theme/planColours.js';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import PlanTrail from './PlanTrail.jsx';
 
 vi.mock('../native/openLink.js', () => ({ openLink: vi.fn() }));
@@ -31,7 +28,6 @@ vi.mock('../domain/plans.js', async (importOriginal) => {
 const TODAY = '2026-10-07';
 let current;
 
-// eslint-disable-next-line no-unused-vars -- used via JSX
 function Harness({ initial, path }) {
   const [store, setStore] = useState(initial);
   current = store;

@@ -10,9 +10,7 @@ vi.mock('./utils/native.js', () => ({
   appLifecycle: { onStateChange: () => () => {} },
 }));
 
-// eslint-disable-next-line no-unused-vars -- used inside renderApp() via JSX
 import App from './App.jsx';
-// eslint-disable-next-line no-unused-vars -- used inside renderApp() via JSX
 import { StoreProvider, STORE_KEY } from './data/StoreProvider.jsx';
 
 function renderApp() {

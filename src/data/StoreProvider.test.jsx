@@ -53,7 +53,6 @@ vi.mock('@capacitor/preferences', () => ({
   },
 }));
 
-// eslint-disable-next-line no-unused-vars -- used inside mount() via JSX
 import { StoreProvider } from './StoreProvider.jsx';
 import { onForeground, onStoreChange, STORE_KEY, V3_BACKUP_KEY } from './StoreProvider.jsx';
 import { v2Store, v3Store } from '../test/legacyStores.js';
@@ -63,7 +62,6 @@ import { migrateV1 } from '../domain/migrateV1.js';
 import { Preferences } from '@capacitor/preferences';
 
 let latest;
-// eslint-disable-next-line no-unused-vars -- used inside mount() via JSX
 function Probe() {
   latest = useStore();
   return <p>{latest.today}</p>;
@@ -889,7 +887,6 @@ describe('rollover timer on resume', () => {
 describe('late onForeground registration', () => {
   it('runs a callback registered from a child effect exactly once after load', async () => {
     const calls = vi.fn();
-    // eslint-disable-next-line no-unused-vars -- used below via JSX
     function Child() {
       useEffect(() => onForeground(calls), []);
       return null;
@@ -1258,7 +1255,6 @@ describe('StoreProvider reference cleanup (Review Focus 1)', () => {
   });
 });
 
-// eslint-disable-next-line no-unused-vars -- used in JSX
 function ForegroundListener({ events }) {
   useEffect(() => {
     const receive = () => events.push('heard');

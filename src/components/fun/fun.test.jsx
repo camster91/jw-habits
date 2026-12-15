@@ -1,14 +1,9 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
 import { render, screen, act, fireEvent, cleanup } from '@testing-library/react';
-// eslint-disable-next-line no-unused-vars -- JSX
 import { StrictMode } from 'react';
-// eslint-disable-next-line no-unused-vars -- JSX
 import Garden from './Garden.jsx';
-// eslint-disable-next-line no-unused-vars -- JSX
 import BadgeToast from './BadgeToast.jsx';
-// eslint-disable-next-line no-unused-vars -- JSX
 import LevelBar from './LevelBar.jsx';
-// eslint-disable-next-line no-unused-vars -- JSX
 import Confetti from './Confetti.jsx';
 
 afterEach(() => {
