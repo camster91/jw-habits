@@ -1,17 +1,14 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { act, fireEvent, render, screen, within } from '@testing-library/react';
 import { useCallback, useMemo, useState } from 'react';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import { MemoryRouter, Route, Routes, useLocation } from 'react-router-dom';
 import { openLink } from '../native/openLink.js';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import { StoreContext } from '../data/useStore.js';
 import { defaultStore } from '../domain/store.js';
 import { withScheduleChange } from '../domain/schedule.js';
 import { BOOKS, chapterIndex, finderUrl } from '../domain/bible.js';
 import { addDays, appDay } from '../domain/day.js';
 import { WARM_LINES } from '../domain/encouragement.js';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import Today from './Today.jsx';
 import { haptics } from '../utils/native.js';
 import { CapacitorHttp } from '@capacitor/core';
@@ -56,7 +53,6 @@ function makeStore(over = {}, schedule = { meetingDays: [2, 0] }) {
 
 let current;
 
-// eslint-disable-next-line no-unused-vars -- used via JSX
 function Harness({ initial, onOpenSettings }) {
   const [store, setStore] = useState(initial);
   current = store;
@@ -76,7 +72,6 @@ function Harness({ initial, onOpenSettings }) {
 }
 
 /** Stands in for the Plans screen: shows the route state it was opened with. */
-// eslint-disable-next-line no-unused-vars -- used via JSX
 function PlansProbe() {
   const location = useLocation();
   return <p data-testid="plans-probe">{JSON.stringify(location.state)}</p>;

@@ -1,8 +1,6 @@
 import { describe, it, expect, vi } from 'vitest';
 import { render, screen, fireEvent, waitFor } from '@testing-library/react';
-// eslint-disable-next-line no-unused-vars -- JSX
 import ShareButton from './ShareButton.jsx';
-// eslint-disable-next-line no-unused-vars -- JSX
 import { StoreContext } from '../../data/useStore.js';
 import { createCard } from '../../share/cards.js';
 import { shareCard } from '../../native/shareCard.js';

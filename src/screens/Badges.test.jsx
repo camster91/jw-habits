@@ -1,11 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { render, screen } from '@testing-library/react';
-// eslint-disable-next-line no-unused-vars -- JSX
 import { MemoryRouter } from 'react-router-dom';
-// eslint-disable-next-line no-unused-vars -- JSX
 import { StoreContext } from '../data/useStore.js';
 import { defaultStore } from '../domain/store.js';
-// eslint-disable-next-line no-unused-vars -- JSX
 import Badges from './Badges.jsx';
 
 describe('Badges', () => {

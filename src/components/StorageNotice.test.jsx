@@ -1,6 +1,5 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import { expect, it, vi } from 'vitest';
-// eslint-disable-next-line no-unused-vars -- used in JSX
 import StorageNotice from './StorageNotice.jsx';
 it('announces a failed save and opens backup settings', () => {
   const backup = vi.fn();

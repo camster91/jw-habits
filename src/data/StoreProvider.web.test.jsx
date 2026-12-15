@@ -4,13 +4,11 @@ vi.mock('../utils/native.js', () => ({
   isNative: false,
   appLifecycle: { onStateChange: () => () => {} },
 }));
-// eslint-disable-next-line no-unused-vars -- used in JSX
 import { StoreProvider, STORE_KEY } from './StoreProvider.jsx';
 import { defaultStore } from '../domain/store.js';
 import { useStore } from './useStore.js';
 
 let state;
-// eslint-disable-next-line no-unused-vars -- used in JSX
 function Probe() {
   state = useStore();
   return <p>Review probe</p>;

@@ -1,14 +1,11 @@
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import { MemoryRouter } from 'react-router-dom';
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { render, screen, within } from '@testing-library/react';
 import i18n from 'i18next';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import { StoreContext } from '../data/useStore.js';
 import { defaultStore } from '../domain/store.js';
 import { withScheduleChange } from '../domain/schedule.js';
 import { BOOKS } from '../domain/bible.js';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import Progress from './Progress.jsx';
 
 // Tuesday 6 October 2026.

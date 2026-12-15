@@ -1,18 +1,13 @@
-// eslint-disable-next-line no-unused-vars -- JSX
 import { MemoryRouter } from 'react-router-dom';
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import { useCallback, useMemo, useState } from 'react';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import { StoreContext } from '../../data/useStore.js';
 import { ANCHOR_PHRASE_TIMES, defaultStore } from '../../domain/store.js';
 import { ACCENTS } from '../../theme/theme.js';
 import en from '../../locales/en.json';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import Onboarding from './Onboarding.jsx';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import Today from '../Today.jsx';
-// eslint-disable-next-line no-unused-vars -- used via JSX
 import Progress from '../Progress.jsx';
 import { LocalNotifications } from '@capacitor/local-notifications';
 
@@ -34,7 +29,6 @@ const SKIP = 'Skip — use defaults';
 let current;
 
 // Mirrors App: onboarding until it is done, then the screens.
-// eslint-disable-next-line no-unused-vars -- used via JSX
 function Harness({ initial }) {
   const [store, setStore] = useState(initial);
   current = store;
