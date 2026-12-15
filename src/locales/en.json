@@ -589,7 +589,7 @@
       "comingUp": "{{label}} · {{date}}",
       "today": "{{label}} · today",
       "comingUpLabel": "Coming up",
-      "openLink": "Open link for {{label}}",
+      "openLink": "Open link for {{label}}: {{host}}",
       "sheet": {
         "new": "Add a date",
         "edit": "Edit date",
